@@ -1,0 +1,11 @@
+fastapi==0.141.1
+uvicorn==0.53.0
+transformers==5.16.1
+gliner==0.2.29
+protobuf==7.36.1
+sentencepiece==0.2.2
+torch==2.14.0
+python-docx==1.2.0
+pymupdf==1.28.2
+Faker==40.39.0
+python-multipart==0.0.32
